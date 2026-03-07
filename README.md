@@ -28,11 +28,6 @@
 
 ---
 
-## 📊 GitHub Stats
-![Vishant's GitHub stats](https://github-readme-stats.vercel.app/api?username=vishant-kataria&show_icons=true&theme=dark)
-
----
-
 ## 📫 Connect With Me
 📧 Email: vishantkataria161@gmail.com  
 📍 Location: Phagwara, Punjab, India  
