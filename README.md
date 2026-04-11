@@ -42,14 +42,6 @@ Welcome to my digital workspace! I'm a computer science student at Lovely Profes
 
 ### 📫 Let's Connect!
 
-<div align="center">
-  <a href="mailto:vishantkataria161@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="http://vishant.xyz">
-    <img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
 
 <br>
 
