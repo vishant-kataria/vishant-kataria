@@ -27,10 +27,6 @@ Welcome to my digital workspace! I'm a computer science student at Lovely Profes
 
 ### 📈 My GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishant-kataria&show_icons=true&theme=tokyonight&cache_seconds=86400" alt="Vishant's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vishant-kataria&layout=compact&theme=tokyonight&cache_seconds=86400" alt="Top Languages" width="48%" />
-</div>
 
 <br>
 
