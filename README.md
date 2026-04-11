@@ -40,8 +40,6 @@ Welcome to my digital workspace! I'm a computer science student at Lovely Profes
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishant-kataria&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=16161e&theme=tokyonight" alt="Activity Graph" />
 </div>
 
-### 📫 Let's Connect!
-
 
 <br>
 
