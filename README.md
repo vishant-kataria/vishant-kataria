@@ -6,10 +6,8 @@ I build websites and teach programming through **Learn with Vishant**. I like gi
 
 ### Start with these projects
 
-| [![Vishant OS](https://raw.githubusercontent.com/vishant-kataria/vishant-os/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/vishant-os) | [![Vishant Payments](https://raw.githubusercontent.com/vishant-kataria/vishant-payments-showcase/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/vishant-payments-showcase) |
+| [![Vishant OS at midnight](https://raw.githubusercontent.com/vishant-kataria/vishant-os/main/docs/showcase/banner.jpg)](https://github.com/vishant-kataria/vishant-os) | [![Link Tree under cherry blossoms](https://raw.githubusercontent.com/vishant-kataria/link-tree/main/docs/showcase/banner.jpg)](https://github.com/vishant-kataria/link-tree) |
 | --- | --- |
-| [![AeroTwin](https://raw.githubusercontent.com/vishant-kataria/aerotwin/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/aerotwin) | [![CareerForge](https://raw.githubusercontent.com/vishant-kataria/careerforge/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/careerforge) |
-| [![Auth System](https://raw.githubusercontent.com/vishant-kataria/auth-system/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/auth-system) | [![DSA in C++](https://raw.githubusercontent.com/vishant-kataria/dsa-cpp/main/docs/showcase/banner.png)](https://github.com/vishant-kataria/dsa-cpp) |
 
 **Try the live projects** · [Desktop](https://vishant.me/projects/) · [Coffee menu](https://payments.vishant.me/) · [Flight dashboard](https://digital-twin-sih.vercel.app/) · [Career coach](https://careerforgeofficial.streamlit.app/) · [Sign-in](https://login.vishant.me/)
 
