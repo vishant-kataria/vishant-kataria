@@ -19,4 +19,4 @@ I practice algorithms in [C++](https://github.com/vishant-kataria/dsa-cpp) and b
 
 Away from the keyboard, I host events, play badminton and study Japanese. I also competed in chess at the school nationals.
 
-[Leave me a note ↗](https://vishant.me/portfolio/#guestbook)
+[Leave me a note ↗](https://vishant.me/portfolio/#guestbook) · [☕ Buy me a coffee](https://payments.vishant.me/) — Powered by my own self-hosted UPI payment verification system.
