@@ -6,7 +6,7 @@ I build websites and teach programming through **Learn with Vishant**. I like gi
 
 ### Start with these projects
 
-| [![Vishant OS at midnight](https://raw.githubusercontent.com/vishant-kataria/vishant-os/main/docs/showcase/banner.jpg)](https://github.com/vishant-kataria/vishant-os) | [![Link Tree under cherry blossoms](https://raw.githubusercontent.com/vishant-kataria/link-tree/main/docs/showcase/banner.jpg)](https://github.com/vishant-kataria/link-tree) |
+| [![Vishant OS at midnight](https://raw.githubusercontent.com/vishant-kataria/vishant-os/main/docs/showcase/banner.jpg)](https://github.com/vishant-kataria/vishant-os) | [![Link Tree in a snowy mountain village](https://raw.githubusercontent.com/vishant-kataria/link-tree/c87d602/docs/showcase/screen.jpg)](https://github.com/vishant-kataria/link-tree) |
 | --- | --- |
 
 **Try the live projects** · [Desktop](https://vishant.me/projects/) · [Coffee menu](https://payments.vishant.me/) · [Flight dashboard](https://digital-twin-sih.vercel.app/) · [Career coach](https://careerforgeofficial.streamlit.app/) · [Sign-in](https://login.vishant.me/)
